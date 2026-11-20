@@ -11,6 +11,8 @@ except ImportError:
 
 try:
     from diffusers import DiffusionPipeline  # type: ignore[import]
+import utils.transport
+import utils.session
 except ImportError:
     DiffusionPipeline = None
 
